@@ -22,6 +22,6 @@ Now transfer this json file to your computer (FTP, NSF, or simply copy the json 
 
 ## Uptime tracking
 
-When you have registered your SGI computer on sginet.flexion.io, you can also use sginet-light for [uptime tracking](https://sginet.flexion.io/#/systems/list). A daemon or cronjob will periodically report uptime to the cloud API. This currently works on IRIX 4, IRIX 5 and IRIX 6.
+When you have registered your SGI computer on sginet.flexion.io, you can also use sginet-light for uptime tracking in the [systems list](https://sginet.flexion.io/#/systems/list). A daemon or cronjob will periodically report uptime to the cloud API. This currently works on IRIX 4, IRIX 5 and IRIX 6.
 
-See [Uptime tracking](uptime-tracking/README.md) for instructions.
+See [Uptime tracking README](uptime-tracking/README.md) for instructions.
